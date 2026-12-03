@@ -75,7 +75,7 @@
     "consumer_rule": "Compare the current time with source generated_at; classify STALE when the configured age is exceeded and UNKNOWN for invalid or future evidence.",
     "expected_cadence": "NIGHTLY_OR_AFTER_MEANINGFUL_CHANGE",
     "future_tolerance_seconds": 300,
-    "publication_cycle": "2026-11-23",
+    "publication_cycle": "2026-12-03",
     "schema_version": "argus_project_state_freshness_v1",
     "stale_after_seconds": 129600
   },
@@ -114,25 +114,25 @@
     "Continue issue #87 sustained PAPER observation without changing the active runtime."
   ],
   "nightly_cycle": {
-    "assessed_at": "2026-11-24T04:30:01.916753+00:00",
-    "classification": "UNQUALIFIED",
-    "completion_deadline": "2026-11-23T00:00:00-05:00",
+    "assessed_at": "2026-12-03T17:09:34.552927+00:00",
+    "classification": "MISSED",
+    "completion_deadline": "2026-12-03T00:00:00-05:00",
     "completion_grace_seconds": 1800,
     "consumer_rule": "Assess the latest qualified consolidation receipt against the most recent 23:30 slot whose completion grace has elapsed; this cadence classification is independent of snapshot age freshness.",
-    "expected_cycle": "2026-11-22",
-    "expected_run_at": "2026-11-22T23:30:00-05:00",
+    "expected_cycle": "2026-12-02",
+    "expected_run_at": "2026-12-02T23:30:00-05:00",
     "latest_receipt_commit": "950dcdb",
-    "latest_receipt_completed_at": "2026-11-23T04:30:01.931043+00:00",
-    "latest_receipt_publication_action": "updated",
-    "latest_receipt_web_publication_action": "updated",
-    "reason": "A receipt exists in the expected window but lacks required publication, Git/CI, or safety evidence.",
+    "latest_receipt_completed_at": "2026-12-01T18:15:05.520347+00:00",
+    "latest_receipt_publication_action": "FAILED",
+    "latest_receipt_web_publication_action": "FAILED",
+    "reason": "The latest receipt predates the expected nightly slot.",
     "schema_version": "argus_project_state_nightly_cycle_v1"
   },
   "operations": {
     "operator_summary": "ATTENTION",
     "paper_safety": "UNESTABLISHED",
     "reliability": "MISSED_EXPECTED_SLOT",
-    "reliability_assessment_date": "2026-11-23",
+    "reliability_assessment_date": "2026-12-03",
     "reliability_execution_outcome": "MISSED_EXPECTED_SLOT",
     "reliability_inferred_cause": "UNKNOWN",
     "watcher": "STOPPED"
@@ -197,7 +197,7 @@
     "surface": "github_issue",
     "url": "https://github.com/newwebservices2025/ai_trader/issues/154"
   },
-  "publication_fingerprint": "2ba5588968fcf025036c1f755ae275c0475951f3323d00523639fdd14c871af0",
+  "publication_fingerprint": "af4e2840570c6cc1e16dcf6aebc6a782e64955bb46ac18b25968254a93e20ef8",
   "roadmap": {
     "active_item_count": 18,
     "done_item_count": 15,
@@ -213,7 +213,7 @@
     "reporting_only": true
   },
   "schema_version": "argus_project_briefing_public_v1",
-  "source_generated_at": "2026-11-24T04:30:01.916753+00:00",
+  "source_generated_at": "2026-12-03T17:09:34.552927+00:00",
   "source_schema_version": "argus_project_state_v1",
   "trading_intelligence": {
     "daily_pnl": 0.0,
@@ -229,8 +229,8 @@
     "unrealized_pnl": "UNAVAILABLE"
   },
   "what_changed": [
-    "ci: 'PASS' -> 'UNKNOWN'",
-    "test_health: 'UNKNOWN_FOR_UNCOMMITTED_WORKTREE' -> 'UNKNOWN'",
-    "nightly_project_state_expected_cycle: '2026-11-21' -> '2026-11-22'"
+    "nightly_project_state_expected_cycle: '2026-11-30' -> '2026-12-02'",
+    "roadmap_active: 0 -> 18",
+    "roadmap_drift: 'NOT_ASSESSABLE' -> 'ALIGNED'"
   ]
 }
